@@ -1,0 +1,9 @@
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+*.env
+.tailscale.env
+*.pem
+id_*
+crash.log
